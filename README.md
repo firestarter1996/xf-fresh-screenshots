@@ -2,6 +2,10 @@
 
 A plugin for Nagram XF. Photos and screenshots you just took show up in the attach sheet right away, first in line with their thumbnail, instead of several seconds later.
 
+## Now part of Speed and Memory
+
+Since 12-10-2026 this plugin lives inside the **Speed and Memory** plugin in Nagram XF, with its own on and off switch in that plugin's settings. Every setting carried over.
+
 ## Why I made it
 
 Right after taking a screenshot I would open the attach sheet in Nagram XF and the newest one or two shots were missing. They showed up seconds later, or only after closing and opening the sheet again.
